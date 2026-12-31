@@ -1,7 +1,7 @@
 {
   "name": "My Dashboard — Home, G.GreenHair & Financials",
   "short_name": "My Dashboard",
-  "description": "A personal command center for home life, business and finances.",
+  "description": "A personal dashboard for home life, business, finances and spirituality.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
